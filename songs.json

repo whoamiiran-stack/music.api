@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "title": "AK47",
+    "artist": "سیمون",
+    "cover": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500",
+    "src": "https://dl.rapop.ir/music/simon-ak47-320.mp3",
+    "duration": "03:55"
+  },
+  {
+    "id": 2,
+    "title": "دلخوری",
+    "artist": "سپهر خلسه و بهزاد لیتو",
+    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500",
+    "src": "https://dl.rapop.ir/music/khalse-leito-delkhori.mp3",
+    "duration": "03:05"
+  },
+  {
+    "id": 3,
+    "title": "بی حس",
+    "artist": "مجهول",
+    "cover": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=500",
+    "src": "https://dl.rapop.ir/music/majhol-bihes.mp3",
+    "duration": "03:02"
+  },
+  {
+    "id": 4,
+    "title": "ستاره",
+    "artist": "کوروش و آیسم",
+    "cover": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500",
+    "src": "https://dl.rapop.ir/music/koorosh-ism-setareh.mp3",
+    "duration": "04:26"
+  },
+  {
+    "id": 5,
+    "title": "مستیم وای",
+    "artist": "اپیکور و اوتلاو",
+    "cover": "https://images.unsplash.com/photo-1487180144351-b8472da7d491?w=500",
+    "src": "https://dl.rapop.ir/music/epicure-outlaw-mastim-vay.mp3",
+    "duration": "03:48"
+  },
+  {
+    "id": 6,
+    "title": "تهران (آکوستیک)",
+    "artist": "شایان اشراقی",
+    "cover": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=500",
+    "src": "https://dl.rapop.ir/music/shayan-eshraghi-tehran-acoustic.mp3",
+    "duration": "02:29"
+  },
+  {
+    "id": 7,
+    "title": "ترن آف",
+    "artist": "اوتلاو",
+    "cover": "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=500",
+    "src": "https://dl.rapop.ir/music/outlaw-turn-off.mp3",
+    "duration": "02:20"
+  },
+  {
+    "id": 8,
+    "title": "بلد نبودم",
+    "artist": "سمیلون",
+    "cover": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500",
+    "src": "https://dl.rapop.ir/music/semilon-balad-naboodam.mp3",
+    "duration": "03:03"
+  },
+  {
+    "id": 9,
+    "title": "تی ان",
+    "artist": "گوچی فلیم و بیگ شگی",
+    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500",
+    "src": "https://dl.rapop.ir/music/gucci-bigshaggy-tn.mp3",
+    "duration": "03:52"
+  },
+  {
+    "id": 10,
+    "title": "حرفیم نی",
+    "artist": "ایسین",
+    "cover": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500",
+    "src": "https://dl.rapop.ir/music/eycin-harfim-ni.mp3",
+    "duration": "02:48"
+  },
+  {
+    "id": 11,
+    "title": "11 شب",
+    "artist": "ناجی",
+    "cover": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=500",
+    "src": "https://dl.rapop.ir/music/naaji-11shab.mp3",
+    "duration": "04:16"
+  },
+  {
+    "id": 12,
+    "title": "جواب",
+    "artist": "ناجی",
+    "cover": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=500",
+    "src": "https://dl.rapop.ir/music/naaji-javab.mp3",
+    "duration": "02:32"
+  },
+  {
+    "id": 13,
+    "title": "کبود",
+    "artist": "ناجی",
+    "cover": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500",
+    "src": "https://dl.rapop.ir/music/naaji-kabood.mp3",
+    "duration": "03:40"
+  },
+  {
+    "id": 14,
+    "title": "فونیکس رایسینگ",
+    "artist": "ناجی",
+    "cover": "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=500",
+    "src": "https://dl.rapop.ir/music/naaji-phoenix-rising.mp3",
+    "duration": "03:06"
+  },
+  {
+    "id": 15,
+    "title": "جنتلمن",
+    "artist": "سیجل",
+    "cover": "https://images.unsplash.com/photo-1487180144351-b8472da7d491?w=500",
+    "src": "https://dl.rapop.ir/music/sijal-gentleman.mp3",
+    "duration": "03:07"
+  },
+  {
+    "id": 16,
+    "title": "این همه",
+    "artist": "شایان یو",
+    "cover": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500",
+    "src": "https://dl.rapop.ir/music/shayan-yo-in-hame.mp3",
+    "duration": "03:46"
+  },
+  {
+    "id": 17,
+    "title": "نعشه",
+    "artist": "خجسته",
+    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500",
+    "src": "https://dl.rapop.ir/music/khojasteh-nashe.mp3",
+    "duration": "02:12"
+  },
+  {
+    "id": 18,
+    "title": "عجب 2 (پیانو)",
+    "artist": "امیر تتلو",
+    "cover": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=500",
+    "src": "https://dl.rapop.ir/music/tataloo-ajab2-piano.mp3",
+    "duration": "07:09"
+  },
+  {
+    "id": 19,
+    "title": "باشه برو",
+    "artist": "هومان",
+    "cover": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500",
+    "src": "https://dl.rapop.ir/music/hooman-bashe-boro.mp3",
+    "duration": "02:44"
+  },
+  {
+    "id": 20,
+    "title": "بام نمون",
+    "artist": "علی اردوان و سپهر خلسه و لیتو",
+    "cover": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500",
+    "src": "https://dl.rapop.ir/music/ardavan-khalse-leito-bam-namoon.mp3",
+    "duration": "03:43"
+  },
+  {
+    "id": 21,
+    "title": "تقلا (ریمیکس)",
+    "artist": "یانگ صادن و هومان",
+    "cover": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=500",
+    "src": "https://dl.rapop.ir/music/young-suden-hooman-taghala-remix.mp3",
+    "duration": "03:12"
+  },
+  {
+    "id": 22,
+    "title": "دکست",
+    "artist": "داریوش تبهکار",
+    "cover": "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=500",
+    "src": "https://dl.rapop.ir/music/daryoush-tabahkar-dekset.mp3",
+    "duration": "02:53"
+  },
+  {
+    "id": 23,
+    "title": "آسمون آبی",
+    "artist": "صادق و امیر خلوت",
+    "cover": "https://images.unsplash.com/photo-1487180144351-b8472da7d491?w=500",
+    "src": "https://dl.rapop.ir/music/sadegh-khalvat-asemoon-abi.mp3",
+    "duration": "04:00"
+  },
+  {
+    "id": 24,
+    "title": "میرقصیدی بام",
+    "artist": "بهزاد لیتو و پوبون و آیسم",
+    "cover": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500",
+    "src": "https://dl.rapop.ir/music/leito-poobon-ism-miraghcidi-bam.mp3",
+    "duration": "03:16"
+  },
+  {
+    "id": 25,
+    "title": "تویوتا",
+    "artist": "سیا",
+    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500",
+    "src": "https://dl.rapop.ir/music/siya-toyota.mp3",
+    "duration": "02:10"
+  },
+  {
+    "id": 26,
+    "title": "دل",
+    "artist": "سمی لو، رها و دن",
+    "cover": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=500",
+    "src": "https://dl.rapop.ir/music/samilow-raha-the-don-del.mp3",
+    "duration": "03:00"
+  },
+  {
+    "id": 27,
+    "title": "شاید نشه",
+    "artist": "سمی لو، رها و هومان",
+    "cover": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500",
+    "src": "https://dl.rapop.ir/music/samilow-raha-hooman-shayad-nashe.mp3",
+    "duration": "04:29"
+  },
+  {
+    "id": 28,
+    "title": "ارغوان",
+    "artist": "کوروش و رها",
+    "cover": "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=500",
+    "src": "https://dl.rapop.ir/music/koorosh-raha-arghavan.mp3",
+    "duration": "04:33"
+  },
+  {
+    "id": 29,
+    "title": "دوباره",
+    "artist": "عرفان و رها",
+    "cover": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500",
+    "src": "https://dl.rapop.ir/music/erfan-raha-dobareh.mp3",
+    "duration": "03:00"
+  },
+  {
+    "id": 30,
+    "title": "یاد تو",
+    "artist": "چرسی",
+    "cover": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=500",
+    "src": "https://dl.rapop.ir/music/charsi-yade-to.mp3",
+    "duration": "02:40"
+  }
+]
